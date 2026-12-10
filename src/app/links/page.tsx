@@ -12,6 +12,7 @@ const whatsapp = 'https://wa.me/message/K5HY32EGIVTFK1'
 const tiktok = 'https://www.tiktok.com/@ayala.design'
 
 const links = [
+  { label: 'המדריך לתאורה נכונה בבית במתנה', href: '/teura', featured: true },
   { label: 'המדריך המלא לעיצוב הבית במתנה', href: '/guide', featured: true },
   { label: 'מוזמנים לכתוב לי בוואטסאפ', href: whatsapp, external: true },
   { label: 'האתר שלי', href: '/' },
