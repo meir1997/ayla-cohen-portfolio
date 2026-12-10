@@ -34,7 +34,7 @@ export default function ConditionalLayout({
     }
   }, [isScrollLocked])
 
-  if (isLanding || pathname === '/links') {
+  if (isLanding || pathname === '/links' || pathname === '/teura') {
     return <>{children}</>
   }
 
