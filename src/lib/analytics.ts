@@ -1,0 +1,2 @@
+export const GA_MEASUREMENT_ID = 'G-TYJP7FEXVC'
+export const META_PIXEL_ID = '1299923258367087'

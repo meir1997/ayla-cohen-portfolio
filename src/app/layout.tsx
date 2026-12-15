@@ -1,6 +1,11 @@
 import type { Metadata } from 'next'
+import { Suspense } from 'react'
+import { GoogleAnalytics } from '@next/third-parties/google'
 import './globals.css'
+import AnalyticsRouteListener from '@/components/AnalyticsRouteListener'
 import ConditionalLayout from '@/components/ConditionalLayout'
+import MetaPixel from '@/components/MetaPixel'
+import { GA_MEASUREMENT_ID } from '@/lib/analytics'
 import { absoluteUrl, siteConfig } from '@/lib/site'
 
 export const metadata: Metadata = {
@@ -85,6 +90,11 @@ export default function RootLayout({
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         <ConditionalLayout>{children}</ConditionalLayout>
+        <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
+        <MetaPixel />
+        <Suspense fallback={null}>
+          <AnalyticsRouteListener />
+        </Suspense>
       </body>
     </html>
   )
