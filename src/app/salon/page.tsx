@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { absoluteUrl } from '@/lib/site'
+import LeadForm from './LeadForm'
 
 const title = '5 הטעויות שהורסות סלון קטן'
 const description =
@@ -81,6 +82,8 @@ export default function SalonGuidePage() {
         >
           כתבו לי "חדר" בוואטסאפ
         </a>
+
+        <LeadForm />
 
         <a href="/" className="mt-10 inline-block" aria-label="לאתר של אילה כהן">
           <img src="/logo-transparent.png" alt="" className="h-14 w-auto opacity-80" />
